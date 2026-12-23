@@ -1,0 +1,22 @@
+From: Payroll & HR Compliance <compliance@hr-portal-update.example>
+Reply-To: verify-desk@fastmail-relay.top
+To: student.demo@jntuk.example
+Subject: Action Required: Mandatory Account Verification
+Date: Tue, 22 Dec 2026 10:05:00 +0530
+Authentication-Results: mx.jntuk.example; spf=softfail; dkim=none; dmarc=fail
+Content-Type: text/plain; charset="utf-8"
+
+Dear Valued Member,
+
+I hope this email finds you well. Kindly be advised that our compliance team is conducting a routine security update to ensure uninterrupted access to your institutional portal.
+
+Furthermore, it is important to note that your account will be restricted within 24 hours if verification is not completed. In order to ensure seamless continuity, please verify your account credentials at your earliest convenience using the secure portal below:
+
+hxxps://portal.verify-account.example.click/sso/login?verify=1
+
+Moreover, we appreciate your prompt attention and cooperation. Should you have any questions, please do not hesitate to reply directly to this email only.
+
+Thank you for your understanding and cooperation.
+
+Sincerely,
+IT Security & Compliance Team

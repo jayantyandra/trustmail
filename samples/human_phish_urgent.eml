@@ -1,0 +1,18 @@
+From: Microsoft Security <alert@m1crosoft-verify.example>
+Reply-To: support-team@quick-help.xyz
+To: employee@acme-corp.example
+Subject: FINAL NOTICE: Your account will be suspended within 2 hours!!
+Date: Mon, 21 Dec 2026 14:12:00 +0530
+Authentication-Results: mx.acme-corp.example; spf=fail; dkim=fail; dmarc=fail
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+
+URGENT! We detected unauthorized access to your account!! Your account will be permanently suspended within 2 hours unless you verify your password right away.
+
+Please click the link below immediately to reset your password and enter your OTP code:
+hxxps://microsoft.login-verify.example.xyz/signin/reset?account=locked
+
+Do not tell anyone about this security breach. Act now or lose access forever!!
+
+IT Helpdesk

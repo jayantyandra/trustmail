@@ -1,0 +1,17 @@
+From: Priya Nair <priya.nair@acme-corp.example>
+To: engineering-team@acme-corp.example
+Subject: Friday sprint review notes & demo schedule
+Date: Mon, 21 Dec 2026 09:45:00 +0530
+Authentication-Results: mx.acme-corp.example; spf=pass; dkim=pass; dmarc=pass
+Content-Type: text/plain; charset="utf-8"
+
+Hey everyone,
+
+Quick recap from Friday's sprint review! We wrapped up the CSV export fix and the UI looks way cleaner now.
+
+If you're demoing tomorrow, drop your slide link in our shared doc before 11 AM so we don't scramble during standup. I'll grab coffee for the folks in room 302.
+
+Let me know if I missed anything — otherwise see you all at 10!
+
+Cheers,
+Priya

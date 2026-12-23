@@ -1,0 +1,19 @@
+From: Campus Events Office <events@university.example>
+To: all-students@university.example
+Subject: Welcome to the Annual Innovation Workshop
+Date: Tue, 22 Dec 2026 12:00:00 +0530
+Authentication-Results: mx.university.example; spf=pass; dkim=pass; dmarc=pass
+Content-Type: text/plain; charset="utf-8"
+
+Dear Students,
+
+I hope this email finds you well. Kindly be advised that registration for the Annual Innovation Workshop is now open for the upcoming semester.
+
+Furthermore, it is important to note that the workshop will feature hands-on sessions in cloud architecture, accessible design, and collaborative engineering. In order to ensure seamless seating arrangements, please check the campus notice board at your earliest convenience.
+
+Moreover, we appreciate your prompt attention to the event schedule. Should you have any questions, please do not hesitate to visit the student affairs desk during regular office hours.
+
+Thank you for your understanding and cooperation.
+
+Warm regards,
+Campus Events Office

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit & Secrets
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+credentials/
+*credentials*.json
+client_secret*.json
+token*.json
+
+# Local datasets & generated models (keep folder structure)
+data/*.csv
+data/*.zip
+data/*.mbox
+data/raw/
+models/*.joblib
+models/*.pkl
+models/metrics.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json

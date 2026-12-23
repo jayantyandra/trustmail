@@ -1,0 +1,28 @@
+# TrustMail Dependencies
+# Core UI & Data
+streamlit>=1.36.0
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Machine Learning & NLP
+scikit-learn>=1.5.0
+joblib>=1.4.0
+
+# Computer Vision & OCR (graceful fallback if system Tesseract is not installed)
+opencv-python-headless>=4.9.0
+Pillow>=10.3.0
+pytesseract>=0.3.10
+
+# Safe Document Parsing (static extraction only; never executes macros)
+PyMuPDF>=1.24.0
+python-docx>=1.1.0
+
+# Optional Read-Only Mailbox Integrations (Gmail & Outlook OAuth 2.0)
+google-auth-oauthlib>=1.2.0
+google-api-python-client>=2.130.0
+msal>=1.28.0
+requests>=2.31.0
+python-dotenv>=1.0.1
+
+# Testing
+pytest>=8.2.0
